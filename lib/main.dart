@@ -1,16 +1,21 @@
 import 'package:material_ui/material_ui.dart';
 
 // TODO 1: Replace 'Your Name' with your own name.
-const String studentName = 'Your Name';
+const String studentName = 'Javeria Munir';
 
 // TODO 2: Finish this function. It must return:
 //   'Good morning'   when hour is less than 12,
 //   'Good afternoon' when hour is less than 17,
 //   'Good evening'   for every other hour.
 String greetingFor(int hour) {
-  return 'Hello';
+  if (hour < 12) {
+    return 'Good morning';
+  }
+  if (hour < 17) {
+    return 'Good afternoon';
+  }
+  return 'Good evening';
 }
-
 void main() {
   runApp(const HelloApp());
 }
@@ -41,7 +46,6 @@ class HelloApp extends StatelessWidget {
             ],
           ),
         ),
-      ),
-    );
+      ));
   }
 }
